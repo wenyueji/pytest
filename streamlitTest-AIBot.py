@@ -120,7 +120,7 @@ for message in st.session_state.messages:
 
 
 # 初始化OpenAI客户端
-client = OpenAI(api_key="", base_url="")
+client = OpenAI(api_key="sk-j9Rj0L44Pq4Cf5bzhz5WoOWu5jVgIred22nV5C7e60PiY01v", base_url="https://apihub.agnes-ai.com/v1")
 
 # 侧边栏
 with st.sidebar:
